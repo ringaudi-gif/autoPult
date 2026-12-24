@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+  <defs>
+    <radialGradient id="apMaskDial" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#27272a" />
+      <stop offset="100%" stop-color="#09090b" />
+    </radialGradient>
+    <linearGradient id="apMaskArc" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="70%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#apMaskDial)" />
+  <g transform="translate(14,14) scale(0.78)">
+    <path d="M 32 94 A 42 42 0 1 1 96 94" fill="none" stroke="#3f3f46" stroke-width="7" stroke-linecap="round" />
+    <path d="M 32 94 A 42 42 0 1 1 102 68" fill="none" stroke="url(#apMaskArc)" stroke-width="7" stroke-linecap="round" />
+    <polygon points="61,72 67,72 65.5,31 62.5,31" fill="#fbbf24" transform="rotate(42 64 68)" />
+    <circle cx="64" cy="68" r="10" fill="#27272a" stroke="#f59e0b" stroke-width="2.5" />
+    <circle cx="64" cy="68" r="4" fill="#fbbf24" />
+  </g>
+</svg>

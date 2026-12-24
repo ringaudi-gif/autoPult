@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+  <defs>
+    <linearGradient id="apBezelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="55%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <radialGradient id="apDialGrad" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#27272a" />
+      <stop offset="70%" stop-color="#141417" />
+      <stop offset="100%" stop-color="#09090b" />
+    </radialGradient>
+    <linearGradient id="apArcGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="70%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#apBezelGrad)" />
+  <rect x="10" y="10" width="108" height="108" rx="24" fill="url(#apDialGrad)" />
+  <path d="M 32 94 A 42 42 0 1 1 96 94" fill="none" stroke="#3f3f46" stroke-width="6" stroke-linecap="round" />
+  <path d="M 32 94 A 42 42 0 1 1 102 68" fill="none" stroke="url(#apArcGrad)" stroke-width="6" stroke-linecap="round" />
+  <g stroke="#e4e4e7" stroke-width="2.5" stroke-linecap="round" opacity="0.8">
+    <line x1="27" y1="78" x2="33" y2="75" />
+    <line x1="26" y1="54" x2="32" y2="56" />
+    <line x1="41" y1="32" x2="45" y2="38" />
+    <line x1="64" y1="24" x2="64" y2="31" />
+    <line x1="87" y1="32" x2="83" y2="38" />
+    <line x1="102" y1="54" x2="96" y2="56" stroke="#f87171" />
+    <line x1="101" y1="78" x2="95" y2="75" stroke="#ef4444" />
+  </g>
+  <polygon points="61,72 67,72 65.5,31 62.5,31" fill="#fbbf24" transform="rotate(42 64 68)" />
+  <circle cx="64" cy="68" r="10" fill="#27272a" stroke="#f59e0b" stroke-width="2.5" />
+  <circle cx="64" cy="68" r="4" fill="#fbbf24" />
+  <rect x="44" y="92" width="40" height="12" rx="6" fill="#27272a" stroke="#3f3f46" stroke-width="1.5" />
+  <text x="64" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="8.5" fill="#fbbf24">АП</text>
+</svg>

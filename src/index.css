@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #f3f4f6;
+  --bg-panel: #ffffff;
+  --bg-well: #f8fafc;
+  --bg-control: #eef1f5;
+  --border-edge: #e2e6ec;
+  --border-strong: #cbd5e1;
+  --text-ink: #0f172a;
+  --text-ink-2: #334155;
+  --text-ink-muted: #64748b;
+  --kb-height: 0px;
+  color-scheme: light;
+}
+
+.dark {
+  --bg-canvas: #0a0a0a;
+  --bg-panel: #171717;
+  --bg-well: #0f0f10;
+  --bg-control: #262626;
+  --border-edge: #262626;
+  --border-strong: #404040;
+  --text-ink: #f5f5f5;
+  --text-ink-2: #d4d4d4;
+  --text-ink-muted: #a3a3a3;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --color-canvas: var(--bg-canvas);
+  --color-panel: var(--bg-panel);
+  --color-well: var(--bg-well);
+  --color-control: var(--bg-control);
+  --color-edge: var(--border-edge);
+  --color-edge-strong: var(--border-strong);
+  --color-ink: var(--text-ink);
+  --color-ink-2: var(--text-ink-2);
+  --color-ink-muted: var(--text-ink-muted);
+}
+
+/* Mobile & Android system behavior foundations */
+html,
+body {
+  overscroll-behavior-y: contain;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a,
+select,
+input,
+label,
+[role="button"] {
+  touch-action: manipulation;
+}
+
+/* Prevent unwanted browser zoom on mobile touchscreens when focusing form fields */
+@media (max-width: 639px) {
+  input[type="text"],
+  input[type="number"],
+  input[type="date"],
+  input[type="password"],
+  input[type="url"],
+  input[type="email"],
+  input[type="search"],
+  input[type="tel"],
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
+/* Safe area & virtual keyboard layout helpers */
+@layer utilities {
+  .safe-top {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .safe-x {
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
+  }
+
+  .keyboard-safe-overlay {
+    padding-top: max(0.75rem, env(safe-area-inset-top, 0px));
+    padding-right: max(0.75rem, env(safe-area-inset-right, 0px));
+    padding-bottom: calc(max(0.75rem, env(safe-area-inset-bottom, 0px)) + var(--kb-height, 0px));
+    padding-left: max(0.75rem, env(safe-area-inset-left, 0px));
+  }
+
+  .modal-scroll-area {
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Custom scrollbars for dashboard views */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 120, 130, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 120, 130, 0.45);
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes ap-needle-sweep {
+  0% {
+    transform: rotate(-118deg);
+  }
+  100% {
+    transform: rotate(35deg);
+  }
+}
+
+@keyframes ap-splash-bar {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes ap-pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.86) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes ap-slide-from-right {
+  0% {
+    opacity: 0.55;
+    transform: translateX(28px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes ap-slide-from-left {
+  0% {
+    opacity: 0.55;
+    transform: translateX(-28px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
